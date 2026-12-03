@@ -16,3 +16,12 @@ Original OGG files, split into Footsteps and Impacts.
 CC0 license: https://creativecommons.org/publicdomain/zero/1.0/
 
 These are raw audio assets for use in Foundry playlists, ambient sounds, and Dynamic Soundscapes. They have not been automatically added as playlist tracks.
+CC0-Rats — added 2026-11-17 for the Session 3 cellar nest (4 clips, all CC0)
+"Squeaky Rat" by Iwan 'qubodup' Gabovitch — CC0
+https://opengameart.org/content/squeaky-rat
+"mouse imitation" by AntumDeluge — CC0
+https://opengameart.org/content/mouse-imitation
+- rat_squeak.ogg = qubodupSqueakyRatPain (unchanged)
+- rat_death.ogg = qubodupSqueakyRatDeath (unchanged)
+- brood_mother_squeal.ogg = SqueakyRat Attack + Death, pitched down with echo
+- rats_in_the_walls_loop.ogg = 20 s loop of scattered SqueakyRat and mouse-2 squeaks, varied pitch, low volume, light echo

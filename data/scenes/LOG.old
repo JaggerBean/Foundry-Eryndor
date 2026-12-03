@@ -1,15 +1,12 @@
-2026/10/27-19:22:49.861 b460 Recovering log #373
-2026/10/27-19:22:49.872 b460 Delete type=0 #373
-2026/10/27-19:22:49.872 b460 Delete type=3 #371
-2026/10/27-22:28:00.393 b1c8 Level-0 table #379: started
-2026/10/27-22:28:00.407 b1c8 Level-0 table #379: 1167085 bytes OK
-2026/10/27-22:28:00.413 b1c8 Delete type=0 #377
-2026/10/27-22:28:00.427 b1c8 Manual compaction at level-0 from '!scenes!68y90HGUWu6AcC0p' @ 72057594037927935 : 1 .. '!scenes.walls!ecn1K4EAN1fFRSV4.vfSCC4Stm7gvKULG' @ 0 : 0; will stop at (end)
-2026/10/27-22:28:00.443 b1c8 Manual compaction at level-1 from '!scenes!68y90HGUWu6AcC0p' @ 72057594037927935 : 1 .. '!scenes.walls!ecn1K4EAN1fFRSV4.vfSCC4Stm7gvKULG' @ 0 : 0; will stop at '!scenes.tokens.delta.items.effects!Tp7WZgYFmnoWRhPy.pzTcReoSnsguBl4l.pzTcReoSnsguBl4l.mmBite0000000000.06LlPZDddykVJ2XW' @ 23253 : 1
-2026/10/27-22:28:00.443 b1c8 Compacting 1@1 + 1@2 files
-2026/10/27-22:28:00.452 b1c8 Generated table #380@1: 476 keys, 144417 bytes
-2026/10/27-22:28:00.452 b1c8 Compacted 1@1 + 1@2 files => 144417 bytes
-2026/10/27-22:28:00.456 b1c8 compacted to: files[ 0 0 1 0 0 0 0 ]
-2026/10/27-22:28:00.457 b1c8 Delete type=2 #375
-2026/10/27-22:28:00.457 b1c8 Delete type=2 #379
-2026/10/27-22:28:00.481 b1c8 Manual compaction at level-1 from '!scenes.tokens.delta.items.effects!Tp7WZgYFmnoWRhPy.pzTcReoSnsguBl4l.pzTcReoSnsguBl4l.mmBite0000000000.06LlPZDddykVJ2XW' @ 23253 : 1 .. '!scenes.walls!ecn1K4EAN1fFRSV4.vfSCC4Stm7gvKULG' @ 0 : 0; will stop at (end)
+2026/11/18-08:09:16.595 b58c Recovering log #389
+2026/11/18-08:09:16.595 b58c Level-0 table #392: started
+2026/11/18-08:09:16.601 b58c Level-0 table #392: 69667 bytes OK
+2026/11/18-08:09:16.614 b58c Delete type=0 #389
+2026/11/18-08:09:16.614 b58c Delete type=3 #383
+2026/11/18-08:09:16.895 7eb4 Compacting 2@0 + 1@1 files
+2026/11/18-08:09:16.907 7eb4 Generated table #394@0: 462 keys, 126473 bytes
+2026/11/18-08:09:16.907 7eb4 Compacted 2@0 + 1@1 files => 126473 bytes
+2026/11/18-08:09:16.910 7eb4 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/18-08:09:16.910 7eb4 Delete type=2 #388
+2026/11/18-08:09:16.910 7eb4 Delete type=2 #390
+2026/11/18-08:09:16.910 7eb4 Delete type=2 #392

@@ -1,3 +1,21 @@
-2026/10/27-22:28:02.682 bed0 Recovering log #319
-2026/10/27-22:28:02.693 bed0 Delete type=0 #319
-2026/10/27-22:28:02.693 bed0 Delete type=3 #317
+2026/12/02-23:28:42.209 462c Recovering log #328
+2026/12/02-23:28:42.221 462c Delete type=0 #328
+2026/12/02-23:28:42.221 462c Delete type=3 #326
+2026/12/02-23:29:29.625 1614 Level-0 table #332: started
+2026/12/02-23:29:29.625 1614 Level-0 table #332: 0 bytes OK
+2026/12/02-23:29:29.630 1614 Delete type=0 #330
+2026/12/02-23:29:29.668 1614 Manual compaction at level-0 from '!playlists!04Ozf84ojAuUFyQi' @ 72057594037927935 : 1 .. '!playlists.sounds!qDjzVngviPFx75Jk.oGZc8HQBsY5gAlSx' @ 0 : 0; will stop at '!playlists.sounds!ijFEIZVd9tV2aUCV.p8ytnSa1YeFNfVTo' @ 9132 : 1
+2026/12/02-23:29:29.668 1614 Compacting 1@0 + 0@1 files
+2026/12/02-23:29:29.673 1614 Generated table #333@0: 38 keys, 7892 bytes
+2026/12/02-23:29:29.673 1614 Compacted 1@0 + 0@1 files => 7892 bytes
+2026/12/02-23:29:29.678 1614 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/02-23:29:29.678 1614 Delete type=2 #327
+2026/12/02-23:29:29.685 1614 Manual compaction at level-0 from '!playlists.sounds!ijFEIZVd9tV2aUCV.p8ytnSa1YeFNfVTo' @ 9132 : 1 .. '!playlists.sounds!qDjzVngviPFx75Jk.oGZc8HQBsY5gAlSx' @ 0 : 0; will stop at (end)
+2026/12/02-23:29:29.717 1614 Manual compaction at level-1 from '!playlists!04Ozf84ojAuUFyQi' @ 72057594037927935 : 1 .. '!playlists.sounds!qDjzVngviPFx75Jk.oGZc8HQBsY5gAlSx' @ 0 : 0; will stop at '!playlists.sounds!ijFEIZVd9tV2aUCV.p8ytnSa1YeFNfVTo' @ 9188 : 1
+2026/12/02-23:29:29.717 1614 Compacting 1@1 + 1@2 files
+2026/12/02-23:29:29.723 1614 Generated table #334@1: 82 keys, 18507 bytes
+2026/12/02-23:29:29.723 1614 Compacted 1@1 + 1@2 files => 18507 bytes
+2026/12/02-23:29:29.724 1614 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/02-23:29:29.725 1614 Delete type=2 #321
+2026/12/02-23:29:29.725 1614 Delete type=2 #333
+2026/12/02-23:29:29.742 1614 Manual compaction at level-1 from '!playlists.sounds!ijFEIZVd9tV2aUCV.p8ytnSa1YeFNfVTo' @ 9188 : 1 .. '!playlists.sounds!qDjzVngviPFx75Jk.oGZc8HQBsY5gAlSx' @ 0 : 0; will stop at (end)

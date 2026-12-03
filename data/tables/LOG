@@ -1,3 +1,7 @@
-2026/10/27-22:28:02.696 b460 Recovering log #321
-2026/10/27-22:28:02.707 b460 Delete type=0 #321
-2026/10/27-22:28:02.708 b460 Delete type=3 #319
+2026/12/02-23:28:42.238 87ac Recovering log #332
+2026/12/02-23:28:42.249 87ac Delete type=0 #332
+2026/12/02-23:28:42.249 87ac Delete type=3 #330
+2026/12/02-23:29:29.608 1614 Level-0 table #337: started
+2026/12/02-23:29:29.608 1614 Level-0 table #337: 0 bytes OK
+2026/12/02-23:29:29.613 1614 Delete type=0 #335
+2026/12/02-23:29:29.630 1614 Manual compaction at level-0 from '!tables!36MyP9geHtEn15WN' @ 72057594037927935 : 1 .. '!tables.results!zusLUUfZHZunKonI.SzWpLkh8e9obJ7zZ' @ 0 : 0; will stop at (end)
