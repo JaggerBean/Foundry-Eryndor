@@ -1,5 +1,5 @@
-2026/12/06-14:50:34.015 d0ec Recovering log #372
-2026/12/06-14:50:34.016 d0ec Level-0 table #374: started
-2026/12/06-14:50:34.039 d0ec Level-0 table #374: 91526 bytes OK
-2026/12/06-14:50:34.099 d0ec Delete type=0 #372
-2026/12/06-14:50:34.099 d0ec Delete type=3 #371
+2026/12/06-15:10:29.959 acb8 Recovering log #375
+2026/12/06-15:10:29.960 acb8 Level-0 table #377: started
+2026/12/06-15:10:29.967 acb8 Level-0 table #377: 91526 bytes OK
+2026/12/06-15:10:29.979 acb8 Delete type=0 #375
+2026/12/06-15:10:29.979 acb8 Delete type=3 #373
