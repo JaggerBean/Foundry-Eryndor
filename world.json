@@ -2,13 +2,13 @@
   "title": "Eryndor",
   "id": "eryndor",
   "system": "dnd5e",
-  "coreVersion": "14.368",
+  "coreVersion": "14.369",
   "compatibility": {
     "minimum": "14",
-    "verified": "14.368"
+    "verified": "14.369"
   },
   "systemVersion": "6.0.6",
-  "lastPlayed": "Sun Dec 06 2026 14:29:46 GMT-0500 (Eastern Standard Time)",
+  "lastPlayed": "Sun Dec 06 2026 14:50:34 GMT-0500 (Eastern Standard Time)",
   "playtime": 363927,
   "packs": [
     {

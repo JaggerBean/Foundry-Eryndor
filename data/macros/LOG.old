@@ -1,3 +1,5 @@
-2026/12/06-14:04:44.316 cabc Recovering log #337
-2026/12/06-14:04:44.327 cabc Delete type=0 #337
-2026/12/06-14:04:44.327 cabc Delete type=3 #335
+2026/12/06-14:29:46.143 837c Recovering log #342
+2026/12/06-14:29:46.143 837c Level-0 table #344: started
+2026/12/06-14:29:46.158 837c Level-0 table #344: 665 bytes OK
+2026/12/06-14:29:46.169 837c Delete type=0 #342
+2026/12/06-14:29:46.169 837c Delete type=3 #341
