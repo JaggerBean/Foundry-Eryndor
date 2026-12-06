@@ -1,73 +1,13 @@
-2026/12/06-14:29:45.992 97f4 Recovering log #846
-2026/12/06-14:29:46.003 97f4 Delete type=0 #846
-2026/12/06-14:29:46.003 97f4 Delete type=3 #845
-2026/12/06-14:31:10.872 760c Level-0 table #850: started
-2026/12/06-14:31:10.890 760c Level-0 table #850: 1487964 bytes OK
-2026/12/06-14:31:10.894 760c Delete type=0 #848
-2026/12/06-14:31:12.473 760c Level-0 table #852: started
-2026/12/06-14:31:12.489 760c Level-0 table #852: 1317974 bytes OK
-2026/12/06-14:31:12.494 760c Delete type=0 #849
-2026/12/06-14:31:13.181 760c Level-0 table #854: started
-2026/12/06-14:31:13.197 760c Level-0 table #854: 1340318 bytes OK
-2026/12/06-14:31:13.201 760c Delete type=0 #851
-2026/12/06-14:31:33.500 760c Level-0 table #856: started
-2026/12/06-14:31:33.516 760c Level-0 table #856: 1347476 bytes OK
-2026/12/06-14:31:33.519 760c Delete type=0 #853
-2026/12/06-14:31:33.520 760c Compacting 4@0 + 1@1 files
-2026/12/06-14:31:33.544 760c Generated table #857@0: 682 keys, 1282720 bytes
-2026/12/06-14:31:33.544 760c Compacted 4@0 + 1@1 files => 1282720 bytes
-2026/12/06-14:31:33.546 760c compacted to: files[ 0 1 0 0 0 0 0 ]
-2026/12/06-14:31:33.547 760c Delete type=2 #840
-2026/12/06-14:31:33.547 760c Delete type=2 #850
-2026/12/06-14:31:33.547 760c Delete type=2 #852
-2026/12/06-14:31:33.547 760c Delete type=2 #854
-2026/12/06-14:31:33.548 760c Delete type=2 #856
-2026/12/06-14:31:48.931 760c Level-0 table #859: started
-2026/12/06-14:31:48.951 760c Level-0 table #859: 1404783 bytes OK
-2026/12/06-14:31:48.953 760c Delete type=0 #855
-2026/12/06-14:31:51.145 760c Level-0 table #861: started
-2026/12/06-14:31:51.161 760c Level-0 table #861: 1392580 bytes OK
-2026/12/06-14:31:51.164 760c Delete type=0 #858
-2026/12/06-14:31:52.060 760c Level-0 table #863: started
-2026/12/06-14:31:52.076 760c Level-0 table #863: 1543470 bytes OK
-2026/12/06-14:31:52.079 760c Delete type=0 #860
-2026/12/06-14:32:01.942 760c Level-0 table #865: started
-2026/12/06-14:32:01.958 760c Level-0 table #865: 1443173 bytes OK
-2026/12/06-14:32:01.961 760c Delete type=0 #862
-2026/12/06-14:32:01.961 760c Compacting 4@0 + 1@1 files
-2026/12/06-14:32:01.987 760c Generated table #866@0: 670 keys, 1323175 bytes
-2026/12/06-14:32:01.987 760c Compacted 4@0 + 1@1 files => 1323175 bytes
-2026/12/06-14:32:01.989 760c compacted to: files[ 0 1 0 0 0 0 0 ]
-2026/12/06-14:32:01.989 760c Delete type=2 #857
-2026/12/06-14:32:01.989 760c Delete type=2 #859
-2026/12/06-14:32:01.990 760c Delete type=2 #861
-2026/12/06-14:32:01.990 760c Delete type=2 #863
-2026/12/06-14:32:01.990 760c Delete type=2 #865
-2026/12/06-14:32:03.673 760c Level-0 table #868: started
-2026/12/06-14:32:03.689 760c Level-0 table #868: 1323726 bytes OK
-2026/12/06-14:32:03.691 760c Delete type=0 #864
-2026/12/06-14:32:04.564 760c Level-0 table #870: started
-2026/12/06-14:32:04.581 760c Level-0 table #870: 1417717 bytes OK
-2026/12/06-14:32:04.583 760c Delete type=0 #867
-2026/12/06-14:32:15.400 760c Level-0 table #872: started
-2026/12/06-14:32:15.416 760c Level-0 table #872: 1287275 bytes OK
-2026/12/06-14:32:15.418 760c Delete type=0 #869
-2026/12/06-14:32:17.652 760c Level-0 table #874: started
-2026/12/06-14:32:17.683 760c Level-0 table #874: 1357297 bytes OK
-2026/12/06-14:32:17.692 760c Delete type=0 #871
-2026/12/06-14:32:17.693 760c Compacting 4@0 + 1@1 files
-2026/12/06-14:32:17.738 760c Generated table #875@0: 670 keys, 1398947 bytes
-2026/12/06-14:32:17.738 760c Compacted 4@0 + 1@1 files => 1398947 bytes
-2026/12/06-14:32:17.750 760c compacted to: files[ 0 1 0 0 0 0 0 ]
-2026/12/06-14:32:17.750 760c Delete type=2 #866
-2026/12/06-14:32:17.751 760c Delete type=2 #868
-2026/12/06-14:32:17.751 760c Delete type=2 #870
-2026/12/06-14:32:17.751 760c Delete type=2 #872
-2026/12/06-14:32:17.751 760c Delete type=2 #874
-2026/12/06-14:32:18.154 760c Level-0 table #877: started
-2026/12/06-14:32:18.181 760c Level-0 table #877: 1323426 bytes OK
-2026/12/06-14:32:18.194 760c Delete type=0 #873
-2026/12/06-14:40:45.473 760c Compacting 1@0 + 1@1 files
-2026/12/06-14:40:45.504 760c Generated table #878@0: 682 keys, 1414057 bytes
-2026/12/06-14:40:45.504 760c Compacted 1@0 + 1@1 files => 1414057 bytes
-2026/12/06-14:40:45.506 760c compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/06-14:50:33.723 d0ec Recovering log #876
+2026/12/06-14:50:33.725 d0ec Level-0 table #880: started
+2026/12/06-14:50:33.753 d0ec Level-0 table #880: 685963 bytes OK
+2026/12/06-14:50:33.802 d0ec Delete type=2 #875
+2026/12/06-14:50:33.802 d0ec Delete type=0 #876
+2026/12/06-14:50:33.802 d0ec Delete type=2 #877
+2026/12/06-14:50:33.802 d0ec Delete type=3 #847
+2026/12/06-14:50:34.724 d300 Compacting 1@0 + 1@1 files
+2026/12/06-14:50:34.756 d300 Generated table #882@0: 681 keys, 1413425 bytes
+2026/12/06-14:50:34.757 d300 Compacted 1@0 + 1@1 files => 1413425 bytes
+2026/12/06-14:50:34.775 d300 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/06-14:50:34.775 d300 Delete type=2 #878
+2026/12/06-14:50:34.776 d300 Delete type=2 #880

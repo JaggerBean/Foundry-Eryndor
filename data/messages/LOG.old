@@ -1,5 +1,5 @@
-2026/12/06-14:29:46.027 c5f0 Recovering log #419
-2026/12/06-14:29:46.029 c5f0 Level-0 table #421: started
-2026/12/06-14:29:46.035 c5f0 Level-0 table #421: 155015 bytes OK
-2026/12/06-14:29:46.046 c5f0 Delete type=0 #419
-2026/12/06-14:29:46.046 c5f0 Delete type=3 #418
+2026/12/06-14:50:33.877 cadc Recovering log #422
+2026/12/06-14:50:33.878 cadc Level-0 table #424: started
+2026/12/06-14:50:33.898 cadc Level-0 table #424: 155015 bytes OK
+2026/12/06-14:50:33.953 cadc Delete type=0 #422
+2026/12/06-14:50:33.953 cadc Delete type=3 #420
