@@ -1,5 +1,21 @@
-2026/11/18-08:09:16.119 53e4 Recovering log #406
-2026/11/18-08:09:16.138 53e4 Level-0 table #409: started
-2026/11/18-08:09:16.147 53e4 Level-0 table #409: 539229 bytes OK
-2026/11/18-08:09:16.160 53e4 Delete type=0 #406
-2026/11/18-08:09:16.160 53e4 Delete type=3 #389
+2026/12/02-23:28:41.906 462c Recovering log #410
+2026/12/02-23:28:41.907 462c Level-0 table #412: started
+2026/12/02-23:28:41.914 462c Level-0 table #412: 155015 bytes OK
+2026/12/02-23:28:41.925 462c Delete type=0 #410
+2026/12/02-23:28:41.925 462c Delete type=3 #408
+2026/12/02-23:29:29.613 1614 Level-0 table #415: started
+2026/12/02-23:29:29.620 1614 Level-0 table #415: 155015 bytes OK
+2026/12/02-23:29:29.624 1614 Delete type=0 #413
+2026/12/02-23:29:29.630 1614 Manual compaction at level-0 from '!messages!00IrWtF1fauQuAe5' @ 72057594037927935 : 1 .. '!messages!zxwYHEhrfWiFcAvL' @ 0 : 0; will stop at '!messages!cxIwvtqdJn26a2Iv' @ 3594 : 1
+2026/12/02-23:29:29.630 1614 Compacting 4@0 + 2@1 files
+2026/12/02-23:29:29.650 1614 Generated table #416@0: 781 keys, 2113653 bytes
+2026/12/02-23:29:29.664 1614 Generated table #417@0: 580 keys, 915100 bytes
+2026/12/02-23:29:29.664 1614 Compacted 4@0 + 2@1 files => 3028753 bytes
+2026/12/02-23:29:29.665 1614 compacted to: files[ 0 2 0 0 0 0 0 ]
+2026/12/02-23:29:29.667 1614 Delete type=2 #404
+2026/12/02-23:29:29.667 1614 Delete type=2 #405
+2026/12/02-23:29:29.667 1614 Delete type=2 #407
+2026/12/02-23:29:29.668 1614 Delete type=2 #409
+2026/12/02-23:29:29.668 1614 Delete type=2 #412
+2026/12/02-23:29:29.668 1614 Delete type=2 #415
+2026/12/02-23:29:29.685 1614 Manual compaction at level-0 from '!messages!cxIwvtqdJn26a2Iv' @ 3594 : 1 .. '!messages!zxwYHEhrfWiFcAvL' @ 0 : 0; will stop at (end)
